@@ -15,7 +15,7 @@ This is an editorial mapping, not a claim about keyword volume. Validate the lan
 | Strategy | /services/digital-marketing | Integrated digital marketing strategy | Customer journeys, channel planning, measurement |
 | Paid acquisition | /services/meta-ads | Meta Ads campaign management | Lead generation, creative testing, remarketing |
 | Evaluation | /portfolio | Agency work and creative approach | Honest concept demonstrations, future real projects |
-| Evidence | /case-studies/[slug] | Project-specific problem and solution | Relevant service links; demos noindexed |
+| Evidence | /portfolio/[slug] | Project-specific problem and solution | Relevant service links; demos noindexed |
 | Informational | /blog/website-redesign-seo-checklist | Website redesign SEO checklist | URL mapping, launch validation |
 | Informational | /blog/building-a-useful-social-content-plan | How to plan social content | Themes, approvals, reporting |
 | Informational | /blog/before-your-first-meta-ads-campaign | Preparing a first Meta campaign | Offer, destination, measurement |

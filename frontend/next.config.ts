@@ -19,16 +19,6 @@ const config: NextConfig = {
         destination: '/blog/website-redesign-seo',
         permanent: true,
       },
-      {
-        source: '/case-studies',
-        destination: '/portfolio',
-        permanent: true,
-      },
-      {
-        source: '/case-studies/:slug',
-        destination: '/portfolio/:slug',
-        permanent: true,
-      },
     ];
   },
   async headers() {
