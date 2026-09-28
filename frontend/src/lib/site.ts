@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import { business, type Founder } from '@/content/business';
 export type { Founder };
+const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const configuredUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
+  (envUrl && !envUrl.includes('localhost') ? envUrl : '') ||
   (process.env.NEXT_PUBLIC_VERCEL_URL ? `https://${process.env.NEXT_PUBLIC_VERCEL_URL}` : '') ||
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '') ||
-  (process.env.NODE_ENV === 'production' ? 'https://techiegrowera.vercel.app' : 'http://localhost:3000');
+  'https://techiegrowera.vercel.app';
 const parsedUrl = new URL(configuredUrl);
 if (
   !['http:', 'https:'].includes(parsedUrl.protocol) ||
@@ -44,7 +45,8 @@ export const site = {
     process.env.NEXT_PUBLIC_SOCIAL_YOUTUBE || business.youtube,
   ].filter(Boolean) as string[],
 };
-export const absolute = (path: string) => new URL(path, site.url).toString();
+export const absolute = (path: string) =>
+  new URL(path, 'https://techiegrowera.vercel.app').toString();
 export function pageMetadata(
   title: string,
   description: string,
