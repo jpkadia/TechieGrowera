@@ -24,7 +24,7 @@ export default function Privacy() {
           Techie Growera (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is an independent digital agency
           studio co-founded by Parth Kadiya and Kush Kadia, operating from Ahmedabad, Gujarat, India. This Privacy
           Policy explains transparently how we collect, process, store, and safeguard your personal information when you
-          visit our website (<Link href="/">https://techiegrowera.vercel.app</Link>), interact with our on-site AI chat assistant, or submit
+          visit our website (<Link href="/">https://www.techiegrowera.tech</Link>), interact with our on-site AI chat assistant, or submit
           a project enquiry.
         </p>
         <p>
@@ -193,7 +193,7 @@ export default function Privacy() {
           <br />
           Phone: {site.phones.join(' / ')}
           <br />
-          Website: <Link href="/">https://techiegrowera.vercel.app/</Link>
+          Website: <Link href="/">https://www.techiegrowera.tech/</Link>
         </p>
       </article>
     </>

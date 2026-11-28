@@ -22,7 +22,7 @@ export default function Terms() {
         <h2>1. Agreement to Terms</h2>
         <p>
           These Terms and Conditions (&ldquo;Terms&rdquo;) govern your access to and use of the Techie Growera website
-          located at <Link href="/">https://techiegrowera.vercel.app</Link>, operated by Techie Growera (&ldquo;we&rdquo;, &ldquo;us&rdquo;,
+          located at <Link href="/">https://www.techiegrowera.tech</Link>, operated by Techie Growera (&ldquo;we&rdquo;, &ldquo;us&rdquo;,
           or &ldquo;our&rdquo;), an independent digital agency studio founded by Parth Kadiya and Kush Kadia in Ahmedabad,
           Gujarat, India.
         </p>
@@ -195,7 +195,7 @@ export default function Terms() {
           <br />
           Phone: {site.phones.join(' / ')}
           <br />
-          Website: <Link href="/">https://techiegrowera.vercel.app/</Link>
+          Website: <Link href="/">https://www.techiegrowera.tech/</Link>
         </p>
       </article>
     </>

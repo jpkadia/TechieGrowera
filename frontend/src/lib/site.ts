@@ -6,7 +6,7 @@ const configuredUrl =
   (envUrl && !envUrl.includes('localhost') ? envUrl : '') ||
   (process.env.NEXT_PUBLIC_VERCEL_URL ? `https://${process.env.NEXT_PUBLIC_VERCEL_URL}` : '') ||
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '') ||
-  'https://techiegrowera.vercel.app';
+  'https://www.techiegrowera.tech';
 const parsedUrl = new URL(configuredUrl);
 if (
   !['http:', 'https:'].includes(parsedUrl.protocol) ||
@@ -46,7 +46,7 @@ export const site = {
   ].filter(Boolean) as string[],
 };
 export const absolute = (path: string) =>
-  new URL(path, 'https://techiegrowera.vercel.app').toString();
+  new URL(path, 'https://www.techiegrowera.tech').toString();
 export function pageMetadata(
   title: string,
   description: string,
