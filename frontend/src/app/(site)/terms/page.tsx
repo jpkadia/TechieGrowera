@@ -6,6 +6,7 @@ export const metadata = pageMetadata(
   'Terms & Conditions',
   'Terms and conditions governing the use of Techie Growera website, project enquiries, service scopes, and intellectual property.',
   '/terms',
+  true,
 );
 
 export default function Terms() {

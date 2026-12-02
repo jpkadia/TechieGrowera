@@ -3,6 +3,7 @@ import { ArrowUpRight, Code2, Sparkles, Search, Check, MoveUpRight } from 'lucid
 import { ButtonLink, SectionHeading, CTA, FAQList, TextLink } from '@/components/ui';
 import { ServiceCards } from '@/components/cards';
 import { HomepageCards } from '@/components/homepage-cards';
+import { FounderGrid } from '@/components/founder-grid';
 import { generalFaqs } from '@/content/services';
 import { portfolio, posts } from '@/content/editorial';
 import { pageMetadata } from '@/lib/site';
@@ -315,6 +316,17 @@ export default function Home() {
           <TextLink href="/blog">Read all insights</TextLink>
         </div>
         <HomepageCards kind="blog" initialItems={posts.slice(0, 3)} />
+      </section>
+      <section className="section container split">
+        <div>
+          <SectionHeading label="MEET THE FOUNDERS" title="The people behind\nTechie Growera." />
+          <p className="lead">
+            Techie Growera was founded by Parth Kadiya and Kush Kadia in Ahmedabad, combining web
+            engineering, creative design and digital marketing under one roof.
+          </p>
+          <TextLink href="/about">More about us</TextLink>
+        </div>
+        <FounderGrid />
       </section>
       <section className="section container faq-section">
         <SectionHeading label="GOOD QUESTIONS" title="Let’s clear a few things up." />

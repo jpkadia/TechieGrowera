@@ -7,6 +7,7 @@ export const metadata = pageMetadata(
   'Contact & Project Enquiries',
   'Tell Techie Growera about your website, creative, SEO or marketing project. Share your goals and discuss a focused scope for your business.',
   '/contact',
+  true,
 );
 export default function Contact() {
   return (

@@ -5,6 +5,7 @@ export const metadata = pageMetadata(
   'Web, Creative & Marketing Services',
   'Explore website development, SEO, graphic design, video editing, social media, digital marketing and Meta Ads services from Techie Growera.',
   '/services',
+  true,
 );
 export default function Services() {
   return (

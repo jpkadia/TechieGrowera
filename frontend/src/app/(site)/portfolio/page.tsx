@@ -7,6 +7,7 @@ export const metadata = pageMetadata(
   'Portfolio & Client Work',
   'Explore Techie Growera’s featured client portfolio projects and production web applications across healthcare, AI, and digital commerce.',
   '/portfolio',
+  true,
 );
 
 export default async function Portfolio() {

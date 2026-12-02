@@ -6,6 +6,7 @@ export const metadata = pageMetadata(
   'Privacy Policy',
   'How Techie Growera collects, uses, protects, and retains project enquiry information, AI chat interactions, and website analytics.',
   '/privacy-policy',
+  true,
 );
 
 export default function Privacy() {

@@ -1,10 +1,12 @@
 import Image from 'next/image';
 import { Breadcrumbs, ButtonLink, CTA, SectionHeading, CheckList, JsonLd } from '@/components/ui';
+import { FounderGrid } from '@/components/founder-grid';
 import { absolute, pageMetadata, site } from '@/lib/site';
 export const metadata = pageMetadata(
   'About Our Digital Agency',
   'Meet the thinking behind Techie Growera: scaling digital presence with intent through web development, creative services and sustainable digital growth.',
   '/about',
+  true,
 );
 export default function About() {
   return (
@@ -100,70 +102,7 @@ export default function About() {
             Techie Growera was founded by Parth Kadiya and Kush Kadia. Start a conversation with us
             about your business, your ideas and the digital presence you want to build.
           </p>
-          <div className="founder-grid">
-            {site.founders.map((founder) => (
-              <article
-                key={founder.name}
-                className="founder-card"
-                itemScope
-                itemType="https://schema.org/Person"
-              >
-                <meta itemProp="name" content={founder.name} />
-                <meta itemProp="jobTitle" content={`Co-Founder & ${founder.role}`} />
-                <meta itemProp="worksFor" content="Techie Growera" />
-                {founder.image ? (
-                  <Image
-                    src={founder.image}
-                    alt={`${founder.name} — Co-Founder & ${founder.role} at Techie Growera`}
-                    title={`${founder.name} — Co-Founder & ${founder.role} at Techie Growera`}
-                    width={224}
-                    height={224}
-                    sizes="112px"
-                    priority
-                    itemProp="image"
-                    className="founder-avatar"
-                  />
-                ) : (
-                  <span aria-hidden="true" className="founder-initials">
-                    {founder.name
-                      .split(' ')
-                      .map((part) => part[0])
-                      .join('')}
-                  </span>
-                )}
-                <h3 itemProp="name">{founder.name}</h3>
-                <p>{founder.role}</p>
-                {(founder.portfolio || founder.linkedin) && (
-                  <div className="founder-links">
-                    {founder.portfolio && (
-                      <a
-                        href={founder.portfolio}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="founder-link"
-                        itemProp="url"
-                      >
-                        Portfolio ↗
-                        <span className="sr-only"> for {founder.name} (opens in new tab)</span>
-                      </a>
-                    )}
-                    {founder.linkedin && (
-                      <a
-                        href={founder.linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="founder-link"
-                        itemProp="sameAs"
-                      >
-                        LinkedIn ↗
-                        <span className="sr-only"> for {founder.name} (opens in new tab)</span>
-                      </a>
-                    )}
-                  </div>
-                )}
-              </article>
-            ))}
-          </div>
+          <FounderGrid priority />
         </div>
       </section>
       <CTA />
