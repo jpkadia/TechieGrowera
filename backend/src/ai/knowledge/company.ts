@@ -13,7 +13,7 @@ export const companyKnowledge = {
       name: 'Parth Kadiya',
       role: 'Web Developer & Technical Lead',
       bio: 'Co-founder and technical architect specializing in high-performance web development, Next.js, modern JavaScript/TypeScript ecosystems, scalable system architecture, and technical SEO foundations.',
-      portfolio: 'https://parthkadiya.vercel.app',
+      portfolio: 'https://parthkadiya.me',
       linkedin: 'https://www.linkedin.com/in/parth-kadiya/',
     },
     {
