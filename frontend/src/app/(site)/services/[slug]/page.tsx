@@ -17,7 +17,7 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const s = getService((await params).slug);
-  return s ? pageMetadata(s.name, s.description, `/services/${s.slug}`, true) : {};
+  return s ? pageMetadata(s.name, s.description, `/services/${s.slug}`) : {};
 }
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const s = getService((await params).slug);
@@ -127,6 +127,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             serviceType: s.name,
             url: absolute(`/services/${s.slug}`),
             provider: { '@id': absolute('/#organization') },
+            areaServed: ['Ahmedabad', 'Gujarat', 'India', 'Worldwide'],
           },
           ...(s.faqs && s.faqs.length > 0
             ? [

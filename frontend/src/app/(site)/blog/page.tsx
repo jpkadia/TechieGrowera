@@ -8,7 +8,6 @@ export const metadata = pageMetadata(
   'Insights on Web, Creative & Growth',
   'Practical articles on website planning, content strategy and campaign preparation from Techie Growera.',
   '/blog',
-  true,
 );
 export default async function Blog({ searchParams }: { searchParams: Promise<{ service?: string }> }) {
   const posts = await getPosts();

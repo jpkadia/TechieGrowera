@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const posts = await getPosts();
   const p = matchPost(posts, slug);
   if (!p) return {};
-  const base = pageMetadata(p.seoTitle, p.metaDescription, p.canonicalPath, true);
+  const base = pageMetadata(p.seoTitle, p.metaDescription, p.canonicalPath);
   return {
     ...base,
     openGraph: {

@@ -6,7 +6,6 @@ export const metadata = pageMetadata(
   'About Our Digital Agency',
   'Meet the thinking behind Techie Growera: scaling digital presence with intent through web development, creative services and sustainable digital growth.',
   '/about',
-  true,
 );
 export default function About() {
   return (

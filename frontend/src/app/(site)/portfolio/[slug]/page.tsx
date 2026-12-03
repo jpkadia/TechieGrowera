@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const portfolio = await getPortfolio();
   const project = portfolio.find((item) => item.slug === slug);
-  return project ? pageMetadata(project.title, project.description, `/portfolio/${project.slug}`, true) : {};
+  return project ? pageMetadata(project.title, project.description, `/portfolio/${project.slug}`, project.demo) : {};
 }
 
 export default async function PortfolioDetailPage({ params }: { params: Promise<{ slug: string }> }) {

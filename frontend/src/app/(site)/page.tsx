@@ -8,8 +8,8 @@ import { generalFaqs } from '@/content/services';
 import { portfolio, posts } from '@/content/editorial';
 import { absolute, pageMetadata, site } from '@/lib/site';
 export const metadata = pageMetadata(
-  'Web Development, SEO & Digital Marketing Agency',
-  'Techie Growera — Web Development, SEO & Digital Marketing Agency. We engineer high-performance business websites, technical SEO, creative design, and Meta Ads for measurable brand growth.',
+  'Web, SEO & Digital Marketing in Ahmedabad',
+  'Techie Growera is a web development, SEO, creative design, and digital marketing agency in Ahmedabad, India helping brands grow with intent.',
   '/',
 );
 // Fail the build if a future change reintroduces request-time server dependencies.
