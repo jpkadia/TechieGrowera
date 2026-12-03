@@ -1,12 +1,12 @@
 import Image from 'next/image';
 import { ArrowUpRight, Code2, Sparkles, Search, Check, MoveUpRight } from 'lucide-react';
-import { ButtonLink, SectionHeading, CTA, FAQList, TextLink } from '@/components/ui';
+import { ButtonLink, SectionHeading, CTA, FAQList, TextLink, JsonLd } from '@/components/ui';
 import { ServiceCards } from '@/components/cards';
 import { HomepageCards } from '@/components/homepage-cards';
 import { FounderGrid } from '@/components/founder-grid';
 import { generalFaqs } from '@/content/services';
 import { portfolio, posts } from '@/content/editorial';
-import { pageMetadata } from '@/lib/site';
+import { absolute, pageMetadata, site } from '@/lib/site';
 export const metadata = pageMetadata(
   'Web Development, SEO & Digital Marketing Agency',
   'Techie Growera — Web Development, SEO & Digital Marketing Agency. We engineer high-performance business websites, technical SEO, creative design, and Meta Ads for measurable brand growth.',
@@ -32,9 +32,9 @@ export default function Home() {
               <span className="headline-dot">↗</span>
             </h1>
             <p>
-              Techie Growera is a web development, design and digital marketing agency founded by
-              Parth Kadiya and Kush Kadia. We build websites, shape brands and scale digital
-              presence with intent.
+              Techie Growera is an Ahmedabad, India-based web development, SEO, creative design and
+              digital marketing agency founded by Parth Kadiya and Kush Kadia. We build
+              high-performance websites, shape brands and scale digital presence with intent.
             </p>
             <div className="button-row">
               <ButtonLink href="/contact">Start a project</ButtonLink>
@@ -333,6 +333,19 @@ export default function Home() {
         <FAQList items={generalFaqs} />
       </section>
       <CTA />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          '@id': absolute('/#website'),
+          name: site.name,
+          alternateName: ['TechieGrowera'],
+          url: site.url,
+          inLanguage: 'en-IN',
+          dateModified: '2026-12-03',
+          publisher: { '@id': absolute('/#organization') },
+        }}
+      />
     </>
   );
 }

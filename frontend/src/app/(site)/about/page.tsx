@@ -122,7 +122,7 @@ export default function About() {
             isPartOf: { '@id': absolute('/#website') },
             mainEntity: site.founders.map((f) => ({
               '@type': 'Person',
-              '@id': absolute(`/about#${f.name.toLowerCase().replace(/\s+/g, '-')}`),
+              '@id': absolute(`/#${f.name.toLowerCase().replace(/\s+/g, '-')}`),
               name: f.name,
               givenName: f.name.split(' ')[0],
               familyName: f.name.split(' ')[1] || '',

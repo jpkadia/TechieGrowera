@@ -7,7 +7,7 @@ export const revalidate = 3600;
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!site.indexable) return [];
 
-  const today = new Date('2026-12-02T18:20:00+05:30');
+  const today = new Date('2026-12-03T13:00:00+05:30');
 
   return [
     {

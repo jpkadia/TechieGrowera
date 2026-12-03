@@ -54,12 +54,13 @@ export function pageMetadata(
   noindex = false,
 ): Metadata {
   const image = path === '/' ? '/opengraph-image' : `${path}/opengraph-image`;
+  const fullTitle = path === '/' ? `${site.name} — ${title}` : `${title} | ${site.name}`;
   return {
-    title: path === '/' ? { absolute: `${site.name} — ${title}` } : title,
+    title: path === '/' ? { absolute: fullTitle } : title,
     description,
     alternates: { canonical: absolute(path) },
     openGraph: {
-      title: `${title} | ${site.name}`,
+      title: fullTitle,
       description,
       url: absolute(path),
       siteName: site.name,

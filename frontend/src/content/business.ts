@@ -14,7 +14,7 @@ export const business = {
       name: 'Parth Kadiya',
       role: 'Web Developer',
       image: '/team/parth.webp',
-      portfolio: 'https://parthkadiya.me',
+      portfolio: 'https://www.parthkadiya.me',
       linkedin: 'https://www.linkedin.com/in/parth-kadiya/',
     },
     {
